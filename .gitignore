@@ -1,0 +1,19 @@
+# Angular
+project-lab12/node_modules/
+project-lab12/dist/
+project-lab12/.angular/
+project-lab12/.vscode/
+project-lab12/*.log
+
+# Spring / Maven
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+
+# H2 database files
+backend/data/
+*.mv.db
+*.trace.db
+
+# OS
+.DS_Store
+Thumbs.db

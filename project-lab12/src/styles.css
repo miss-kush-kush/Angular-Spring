@@ -1,0 +1,65 @@
+body {
+ background: url("https://placehold.co/100x100/FFFFFF/EFEFEF/png?text=53021");
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+body {
+  background-color: #f4f4f9;
+  color: #333;
+  font-size: 16px;
+  line-height: 1.5;
+  padding: 20px;
+}
+
+header {
+  background-color: #afa54c;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  position: fixed;
+  width: 100%;
+  bottom: 0;
+}
+
+h1 {
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+
+.router-outlet {
+  margin-top: 20px;
+}
+
+a {
+  text-decoration: none;
+  color: #afa54c;
+}
+
+a:hover {
+  color: #938b40;
+}
+
+button {
+  background-color: #afa54c;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  background-color: #938b40;
+}

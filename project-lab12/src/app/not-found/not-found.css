@@ -1,0 +1,25 @@
+.nf-container {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: sans-serif;
+}
+
+.nf-card {
+  text-align: center;
+  padding: 20px;
+}
+
+.nf-emoji {
+  font-size: 48px;
+}
+
+.nf-title {
+  font-size: 24px;
+  margin: 10px 0;
+}
+
+.nf-desc {
+  color: #555;
+}

@@ -1,0 +1,14 @@
+<ul>
+  @for (person of people; track person.id) {
+  <li>
+    <a [routerLink]="['/details', person.id]">
+      {{ person.firstName }} {{ person.lastName }}
+      <button
+        class="delete"
+        (click)="delete(person); $event.stopPropagation()">
+        Remove
+      </button>
+    </a>
+  </li>
+}
+</ul>
